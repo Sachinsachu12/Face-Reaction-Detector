@@ -1,2 +1,2 @@
-# Face-Reaction-Detection
+# Face-Reaction-Detector
 Analyse multiple face reaction
